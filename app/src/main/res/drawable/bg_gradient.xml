@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 清霜柔透：霜蓝 → 冰白 → 淡青 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="315"
+        android:startColor="#DCEBF5"
+        android:centerColor="#EEF6F7"
+        android:endColor="#D9F0EC"
+        android:type="linear" />
+</shape>
